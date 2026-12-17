@@ -1,0 +1,9 @@
+# Render Blueprint — 绘本生成网站（Vite 静态站）
+# 口令走 VITE_OWNER_PASSWORD 环境变量；不设则 owner 后台登录不可用（安全默认）。
+services:
+  - type: web
+    name: hugo-storybook-site
+    runtime: static
+    branch: main
+    buildCommand: npm install && npm run build
+    staticPublishPath: ./dist
